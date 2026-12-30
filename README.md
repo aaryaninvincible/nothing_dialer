@@ -9,6 +9,10 @@ Built with **Flutter**, **Clean Architecture + MVVM**, **Riverpod**, and **Andro
 
 ---
 
+## Where to start
+
+Build the test version and review its requested permissions before assigning the default phone role. Use a test device and confirm you can restore the previous dialer.
+
 ## 📱 AMOLED Dot-Matrix Interface Preview
 
 <p align="center">
